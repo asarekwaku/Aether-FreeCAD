@@ -108,6 +108,7 @@
         <file>freecadsplash12.png</file>
         <file alias="VentX">VentX.png</file>
         <file alias="VentXSplash">VentXSplash.png</file>
+        <file alias="VentXSplash_2x">VentXSplash_2x.png</file>
         <file alias="VentXAbout">VentXAbout.png</file>
         <file>freecadsplash2_2x.png</file>
         <file>freecadsplash2.png</file>
